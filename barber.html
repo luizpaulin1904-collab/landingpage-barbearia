@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LandingPageBarber</title>
+    
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+  --dourado: #C6A75E;
+  --preto: #0d0d0d;
+  --branco: #F5F5F5;
+}
+body{
+    background-color: var(--preto);
+    color: var(--branco);
+    font-family: 'montserrat' ,sans-serif;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    
+    
+
+}
+.navbar ul{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+.navbar ul li a{text-decoration: none;
+color: var(--branco);
+font-size: 0.95rem;} 
+.logo{color: var(--dourado);
+font-size: 1.6rem;
+font-family: 'Playfair Display';}
+.btn{text-decoration: none;}
+.hero{
+padding: 150px 40px;
+font-family: 'Playfair Display' ,sans-serif;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 24px;
+}
+.hero h1{
+    font-size: 3.5rem;
+    line-height: 1.2;
+    max-width: 700px;
+}
+.hero p {
+    font-size: 1.1rem;
+    font-family: 'Montserrat', sans-serif;
+    max-width: 550px;
+    line-height: 1.8;
+    color: #aaaaaa;
+}
+.btn-principal {
+    background-color: var(--dourado);
+    color: var(--preto);
+    padding: 14px 36px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.servicos {
+    padding: 100px 40px;
+    text-align: center;
+}
+
+.servicos h2 {
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 2.5rem;
+    color: var(--dourado);
+    margin-bottom: 60px;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+
+.card {
+    background-color: #1a1a1a;
+    padding: 40px 32px;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.card h3 {
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 1.4rem;
+    color: var(--branco);
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #aaaaaa;
+    line-height: 1.7;
+}
+
+.preco {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--dourado);
+    margin-top: auto;
+}
+.depoimentos {
+    padding: 100px 40px;
+    text-align: center;
+}
+
+.depoimentos h2 {
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 2.5rem;
+    color: var(--dourado);
+    margin-bottom: 60px;
+}
+
+.cards-depoimentos {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+
+.depoimento {
+    background-color: #111111;
+    padding: 40px 32px;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.depoimento p {
+    font-size: 0.95rem;
+    color: #aaaaaa;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+.depoimento span {
+    color: var(--dourado);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+.contato {
+    padding: 100px 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.contato h2 {
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 2.5rem;
+    color: var(--dourado);
+}
+
+.contato p {
+    font-size: 1rem;
+    color: #aaaaaa;
+    line-height: 1.7;
+}
+.whatsapp-fixo {
+    position: fixed;
+    bottom: 32px;
+    right: 32px;
+    background-color: #25D366;
+    color: var(--branco);
+    font-size: 1.8rem;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <span class="logo">Dom Cortes</span>
+        <ul>
+            <li><a href="#">Serviços</a></li>
+            <li><a href="#">Depoimentos</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
+
+    </nav>
+    <section class="hero">
+        <h1>Precisão, Estilo e Presença</h1>
+        <p>Na Dom Cortes, cada detalhe é pensado para elevar sua imagem. Mais 
+        do que um corte, entregamos experiência, personalidade e padrão premium em cada atendimento.</p>
+        <a class="btn-principal" href="#">Agende seu horário.</a>
+    </section>
+    <section class="servicos" id="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Corte Clássico</h3>
+            <p>Tesoura e máquina com acabamento perfeito.</p>
+            <span class="preco">R$ 35</span>
+        </div>
+        <div class="card">
+            <h3>Barba Completa</h3>
+            <p>Modelagem, hidratação e finalização.</p>
+            <span class="preco">R$ 30</span>
+        </div>
+        <div class="card">
+            <h3>Combo King</h3>
+            <p>Corte + barba com desconto especial.</p>
+            <span class="preco">R$ 55</span>
+        </div>
+    </div>
+</section>
+<section class="depoimentos" id="depoimentos">
+    <h2>O que dizem nossos clientes</h2>
+    <div class="cards-depoimentos">
+        <div class="depoimento">
+            <p>"Melhor barbearia do bairro, saio sempre satisfeito!"</p>
+            <span>— Carlos M.</span>
+        </div>
+        <div class="depoimento">
+            <p>"Atendimento top e preço justo. Recomendo demais."</p>
+            <span>— Rafael S.</span>
+        </div>
+        <div class="depoimento">
+            <p>"Ambiente incrível e profissionais muito atenciosos."</p>
+            <span>— Bruno T.</span>
+        </div>
+    </div>
+</section>
+<section class="contato" id="contato">
+    <h2>Onde nos encontrar</h2>
+    <p>Rua das Palmeiras, 142 — Santo André, SP</p>
+    <p>Segunda a Sábado: 9h às 20h</p>
+    <a class="btn-principal" href="https://wa.me/5511999999999" target="_blank">Agendar pelo WhatsApp</a>
+</section>
+<a class="whatsapp-fixo" href="https://wa.me/5511999999999" target="_blank">💬</a>
+</body>
+</html>
